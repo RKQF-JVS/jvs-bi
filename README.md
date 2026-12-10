@@ -75,7 +75,7 @@ ETL是将业务系统的数据经过抽取、清洗转换之后加载到数据�
 
 ### 技术交流与商务支持
 
-<img width="214" height="376" alt="微信图片_20261117172047_92_98" src="https://github.com/user-attachments/assets/b98212ba-182c-4ffd-8a9c-452737b0767f" />
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/64d41061-b684-49da-bf8d-3cc1d10c8039" />
 
 
 
@@ -101,6 +101,7 @@ ETL是将业务系统的数据经过抽取、清洗转换之后加载到数据�
 
 
 如因人数限制无法加群时，可加运营同学拉入技术交流群
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/b059f28f-dbd2-435d-8b19-d646d5870ac8" />
 
 ![谭京](https://github.com/user-attachments/assets/41c06e3e-efe0-42fc-b50c-b9cc3f1dffed)
 
