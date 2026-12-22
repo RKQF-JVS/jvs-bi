@@ -75,7 +75,7 @@ ETL是将业务系统的数据经过抽取、清洗转换之后加载到数据�
 
 ### 技术交流与商务支持
 
-<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/e8c48bfe-64f2-445a-8690-8ce1cf3c0097" />
+<img width="203" height="341" alt="微信图片_20261222085931_141_98" src="https://github.com/user-attachments/assets/7f49516f-134a-4ceb-9dd8-6bee94b35191" />
 
 
 
